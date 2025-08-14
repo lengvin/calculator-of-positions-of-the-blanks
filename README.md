@@ -1,0 +1,1 @@
+# calculator-of-positions-of-the-blanks
